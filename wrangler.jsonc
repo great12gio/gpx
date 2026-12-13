@@ -1,0 +1,17 @@
+{
+  // Workers Builds(GitHub 연동) 배포 설정. 대시보드의 현재 운영 설정과 동일하게 맞춤.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gpx",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-24",
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "gpx.gios.blog", "zone_name": "gios.blog" }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": { "enabled": true, "head_sampling_rate": 1, "invocation_logs": true }
+  }
+}
