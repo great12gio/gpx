@@ -7,7 +7,7 @@
   "workers_dev": true,
   "preview_urls": false,
   "routes": [
-    { "pattern": "gpx.gios.blog", "zone_name": "gios.blog" }
+    { "pattern": "gpx.gios.blog/*", "zone_name": "gios.blog" }
   ],
   "observability": {
     "enabled": true,
