@@ -7,8 +7,10 @@
   "workers_dev": true,
   "preview_urls": false,
   "routes": [
-    { "pattern": "gpx.gios.blog", "zone_name": "gios.blog" }
+    { "pattern": "gpx.gios.blog/*", "zone_name": "gios.blog" }
   ],
+  // PR 미리보기 빌드(wrangler preview)에 필요
+  "previews": {},
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1,
